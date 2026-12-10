@@ -1,4 +1,0 @@
-*.env
-*.local.json
-*credentials*
-.DS_Store
